@@ -1,61 +1,57 @@
-
+/* Настройки фона (обоев) и основного текста */
 body {
-
+  /* Вставьте прямую ссылку на картинку вместо текста в скобках */
   background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWb2Z3wy8YIaXQUVAZyU1TzQRMZdjklnbSmAUhwljvpA&s=10');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  background-color: #2b0918;
 
+  background-repeat: no-repeat;       /* Убирает повторение плиткой */
+  background-size: cover;             /* Растягивает картинку на весь экран */
+  background-position: center center; /* Центрирует фон */
+  background-attachment: fixed;       /* Фиксирует обои при прокрутке */
+
+  background-color: #2b0918;          /* Тёмно-розовый запасной фон, пока грузится картинка */
+  color: #ffe6f0;                     /* Светло-розовый текст для хорошей читаемости */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Центральный блок для всего контента */
+.container {
+  max-width: 800px;                   /* Ограничиваем ширину, чтобы текст легко читался */
+  margin: 0 auto;                     /* Ставим блок ровно по центру экрана */
+  padding: 30px;
+
+  background-color: rgba(56, 11, 31, 0.85); /* Полупрозрачный тёмно-розовый фон под текстом */
+  border: 2px solid #992658;          /* Тёмно-розовая рамка */
+  border-radius: 15px;                /* Скруглённые углы */
+
+  /* Выстраиваем элементы друг под другом по центру (не в одну строку) */
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-
-
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  color: #fce4ec;
-  margin: 0;
-  padding: 40px 20px;
-  min-height: 100vh;
 }
 
-
-.container {
-  background-color: rgba(58, 12, 33, 0.85);
-  border: 2px solid #ad1457;
-  border-radius: 20px;
-  padding: 35px;
-  max-width: 650px;
-  width: 100%;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
-
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
-}
-
-
-h1, h2 {
-  color: #ff80ab;
-  margin: 0;
-}
-
-
-p {
-  line-height: 1.6;
-  margin: 0;
-  font-size: 17px;
-}
-
-
-img {
-  max-width: 100%;
+/* Настройки для картинок внутри сайта */
+.container img {
+  max-width: 100%;                    /* Картинка не вылезет за края блока */
   height: auto;
-  border-radius: 15px;
-  border: 2px solid #d81b60;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  border-radius: 10px;                /* Скругление углов у фото */
+  margin: 20px 0;                     /* Отступы сверху и снизу от текста */
+  border: 2px solid #cc3377;
 }
 
+/* Заголовки и ссылки */
+h1, h2 {
+  color: #ff80b3;
+}
+
+a {
+  color: #ff4d94;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
